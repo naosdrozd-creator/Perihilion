@@ -1,0 +1,39 @@
+body {
+    margin: 10px;
+    min-height: 100vh;
+    color: #f3f4f6;
+    font-family: "Space Grotesk", system-ui, -apple-system;
+    
+    background: linear-gradient(rgba(11, 15, 25, 0.55), rgba(11, 15, 21, 0.7) 50%, rgba(0, 0, 0, 1) 100%),
+    url("bg-space.jpg") center / cover no-repeat fixed;
+}
+
+h1 {
+    font-family: "Orbitron", "Space Grotesk", sans-serif;
+    letter-spacing: 0.2rem;
+    font-size: 4rem;
+    color: #e0d8a0;
+    text-shadow: 0 0 10px #6d69e9cc, 0 0 20px #c6e70bc0, 0 0 30px #ef0505b3, 0 0 40px #86f203a9, 0 0 50px #ecedf0c3, 0 0 60px #eb86d9d3, 0 0 70px #0ec1f3dc;
+    display: inline-block;
+    padding: 10px 10px 10px 10px;
+    border: 2px solid #0aa7ea;
+    border-radius: 15px 15px 15px 15px;
+    box-shadow: 0 8px 24px rgba(220, 240, 3, 0.804);
+    margin: 5px 10px 10px 5px;
+}
+
+h3 {
+    font-family: "Orbitron", "Space Grotesk", sans-serif;
+    letter-spacing: 0.1rem;
+    font-size: 2rem;
+    color: #f64e06;
+    text-shadow: 0 0 10px #6d69e9cc, 0 0 20px #c6e70bc0, 0 0 30px #ef0505b3, 0 0 40px #86f203a9, 0 0 50px #ecedf0c3, 0 0 60px #eb86d9d3, 0 0 70px #0ec1f3dc;
+    display: inline-block;
+    padding: 10px 10px 10px 20px;
+    margin: 5px 10px 10px 5px;
+    background-color: rgba(26, 52, 180, 0.461);
+    border-radius: 15px 15px 15px 15px;
+    border: 2px solid #ee0616;
+    top: 10px;
+}
+
