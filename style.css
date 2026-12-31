@@ -1,5 +1,6 @@
 body {
-    margin: 10px;
+    position: relative;
+    margin: 0;
     min-height: 100vh;
     color: #f3f4f6;
     font-family: "Space Grotesk", system-ui, -apple-system;
@@ -8,32 +9,132 @@ body {
     url("bg-space.jpg") center / cover no-repeat fixed;
 }
 
-h1 {
+.h1-card {
+    padding: 5px 15px 5px 15px;
     font-family: "Orbitron", "Space Grotesk", sans-serif;
     letter-spacing: 0.2rem;
-    font-size: 4rem;
+    font-size: 1.5rem;
     color: #e0d8a0;
     text-shadow: 0 0 10px #6d69e9cc, 0 0 20px #c6e70bc0, 0 0 30px #ef0505b3, 0 0 40px #86f203a9, 0 0 50px #ecedf0c3, 0 0 60px #eb86d9d3, 0 0 70px #0ec1f3dc;
     display: inline-block;
-    padding: 10px 10px 10px 10px;
     border: 2px solid #0aa7ea;
     border-radius: 15px 15px 15px 15px;
     box-shadow: 0 8px 24px rgba(220, 240, 3, 0.804);
-    margin: 5px 10px 10px 5px;
+    margin: 5px;
+    width: fit-content;
+    height: fit-content;
+    position: fixed;
+    left: 40px;
+    top: 40px;
 }
 
-h3 {
+.h3-card {
+    padding: 0.2rem;
     font-family: "Orbitron", "Space Grotesk", sans-serif;
     letter-spacing: 0.1rem;
-    font-size: 2rem;
+    font-size: 1.25rem;
     color: #f64e06;
     text-shadow: 0 0 10px #6d69e9cc, 0 0 20px #c6e70bc0, 0 0 30px #ef0505b3, 0 0 40px #86f203a9, 0 0 50px #ecedf0c3, 0 0 60px #eb86d9d3, 0 0 70px #0ec1f3dc;
     display: inline-block;
-    padding: 10px 10px 10px 20px;
-    margin: 5px 10px 10px 5px;
     background-color: rgba(26, 52, 180, 0.461);
+    box-shadow: 0 8px 24px rgba(237, 37, 6, 0.767);
     border-radius: 15px 15px 15px 15px;
     border: 2px solid #ee0616;
-    top: 10px;
+    width: fit-content;
+    height: fit-content;
+    margin: 5px;
+    position: fixed;
+    right: 100px;
+    top: 130px;
 }
+
+.intro-card {
+    padding: 0.2rem; 
+    font-family: "Orbitron", "Space Grotesk", sans-serif;
+    letter-spacing: 0.1rem;
+    font-size: 1rem;
+    color: #f64e06;
+    width: fit-content;
+    margin: 5px; 
+    position: fixed;
+    right: 525px;
+    top: 100px;
+}
+
+.greet-card {
+    padding: 0.2rem; 
+    font-family: "Orbitron", "Space Grotesk", sans-serif;
+    letter-spacing: 0.1rem;
+    font-size: 1rem;
+    color: #f64e06;
+    margin: 5px;
+    position: fixed;
+    left: 350px;
+    top: 180px;
+} 
+
+.info-card {
+    position: fixed;
+    left: 200px;
+    bottom: 10px;
+    font-size: 1rem;
+    letter-spacing: 0.1rem;
+    color: #f64e06;
+    font-style: italic;
+    font-family: "Orbitron", "Space Grotesk", sans-serif;
+    margin: 5px;
+    padding: 0.2rem; 
+    position: fixed;
+    left: 700px;
+    bottom: 60px;
+}
+
+.action {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    position: fixed;
+    top: 300px;
+    left: 80px;
+    padding: 0.2rem;
+    flex-wrap: wrap;
+    width: 100px;
+    margin: 5px;
+}
+
+#dataExplorer {
+    color: rgb(37, 115, 232);
+    border-radius: 10px 10px 0 0;
+    background-color: #000000fa;
+    border: 2px solid #0aa7ea;
+}
+
+#solarSystem {
+    color: rgb(37, 115, 232);
+    background-color: #060501f3;
+    border: 2px solid #0aa7ea;
+}
+
+#milkyWay {
+    color: rgb(37, 115, 232);
+    border: 2px solid #0aa7ea;
+    background-color: #000000fa;
+}
+
+#galaxyCluster {
+    color: rgb(37, 115, 232);
+    border-radius: 0 0 10px 10px;
+    background-color: #000000fa;
+    border: 2px solid #0aa7ea;
+}
+
+.calculator-card {
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    bottom: 150px;
+    left: 300px;
+    margin: 10px;
+}
+
 

@@ -8,20 +8,47 @@
       <title>Perihelion</title>
     </head>
     <body>
-    <div class="card">
+    <div class="h1-card">
       <h1>Perihelion</h1>
+    </div>
+    <div class="h3-card">
       <h3>The asteroid tracker.</h3>
     </div>
-    <div class="card">
+    <div class="intro-card">
       <p id="status">Welcome dear cosmic exprorer!</p>
+    </div>
+    <div class="greet-card">
       <p id="greet">I am thrilled to present the Perihelion mobile app.</p>
     </div>
+    <div class="action">
+      <button id="dataExplorer">Astronomy Data Explorer</button>
       <button id="solarSystem">Open Solar System Simulation</button>
       <button id="milkyWay">Milky Way Simulation</button>
       <button id="galaxyCluster">Galaxy Cluster Simulation</button>
+    </div>
+    <div class="info-card">
       <p id="description">Upcoming close approaches of asteroids and comets,
-        <br>live from NASA JPL's Center for Near-Earth Object Studies.</p>
+        <br>live from NASA JPL's Center for Near-Earth Object Studies,
+        <br>in your device.</p>
+    </div>
+    <section class="calculator-card">
+      <input id="input" type="number" placeholder="Enter number">
 
-      <script src="script.js"></script>
+      <select id="unit-select1">
+        <option value="au">Astronomical Units (AU)</option>
+        <option value="light-years">Light Years</option>
+      </select>
+
+      <p id="to-value">to:</p>
+
+      <select id="unit-select2">
+        <option value="au">Astronomical Units (AU)</option>
+        <option value="light-years">Light Years</option>
+      </select>
+
+      <button id="convert-button">Convert</button>
+      <p id="result"></p>
+    </section>
+    <script src="script.js"></script>
     </body>
 </html>
